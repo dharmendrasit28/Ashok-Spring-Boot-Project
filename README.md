@@ -1,1 +1,1 @@
-# 87-SBMS
+# spring-ai-apps

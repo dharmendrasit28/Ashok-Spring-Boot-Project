@@ -1,0 +1,19 @@
+spring:
+  ai:
+    openai:
+      api-key: 
+
+      chat:
+        options:
+          model: gpt-4o
+          max-tokens: 1000
+
+      embedding:
+        options:
+          model: text-embedding-3-small
+          dimensions: 1024
+
+    vectorstore:
+      pinecone:
+        api-key: 
+        index-name: 

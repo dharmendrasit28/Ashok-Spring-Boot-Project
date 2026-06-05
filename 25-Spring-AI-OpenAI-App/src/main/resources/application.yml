@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: 25-Spring-AI-OpenAI-App
+  ai:
+    openai:
+      api-key: 
+      chat:
+        options:
+          model: gpt-4o
+          max-tokens: 100
